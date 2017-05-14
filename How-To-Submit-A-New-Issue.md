@@ -1,7 +1,7 @@
 ---
 ---
 
-# How to create a new issue:
+# How to submit a new issue:
 1. Log into GitHub.
     * Note: If you need to create an account first, I recommend using your in-game pilot name.
 2. Navigate to the Issues tab, near the top of this page (https://github.com/MechWarriorOnline/issue-tracker/issues).  
