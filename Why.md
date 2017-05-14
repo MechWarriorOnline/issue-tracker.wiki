@@ -29,7 +29,7 @@ As a software engineer, I cringe when I see certain bugs that should never have 
 ---
 
 ## Why? (Part 3)
-*Taken from [my reply](https://www.reddit.com/r/OutreachHPG/comments/67ya6m/unofficial_public_issue_tracker_for_mwo/dgvoj38/) to a user's comment on the [original announcement](https://www.reddit.com/r/OutreachHPG/comments/67ya6m/unofficial_public_issue_tracker_for_mwo/) of this Issue Tracker on Reddit*
+*(Taken from [my reply](https://www.reddit.com/r/OutreachHPG/comments/67ya6m/unofficial_public_issue_tracker_for_mwo/dgvoj38/) to a user's comment on the [original announcement](https://www.reddit.com/r/OutreachHPG/comments/67ya6m/unofficial_public_issue_tracker_for_mwo/) of this Issue Tracker on Reddit)*
 
 For a while, I have been making jokes to my unit that I will just apply to PGI, go to work for them as a dev, and start tackling some of these issues myself.
 
@@ -54,7 +54,7 @@ The best solution that I can come up with is similarly twofold:
 
 * Provide information that is immediately useful to the devs, e.g. bugs and easy-to-implement enhancements.
 
-* Provide information that is immediately useful to the decision-makers, e.g. prioritized uncontroversial issues that are ranked by votes from a large cross-section of the community.
+* Provide information that is immediately useful to the decision-makers, e.g. prioritized *un*controversial issues that are ranked by votes from a large cross-section of the community.
 
 Why go through all this effort? I owe it to myself, and to the enjoyment I get out of MWO. I am hoping a sizable chunk of the community feels similarly to me, and takes the time to upvote all the issues that resonate with them.
 
