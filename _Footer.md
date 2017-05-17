@@ -1,0 +1,1 @@
+[How To Upvote An Issue](https://github.com/MechWarriorOnline/issue-tracker/wiki/How-To-Upvote-An-Issue)
