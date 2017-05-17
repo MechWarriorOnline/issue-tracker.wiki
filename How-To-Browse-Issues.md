@@ -7,6 +7,7 @@ It looks like this: ![](https://help.github.com/assets/images/help/repository/re
 2. Open the desired issue by clicking on it.
 
 ---
+---
 See also [How To Upvote An Issue](https://github.com/MechWarriorOnline/issue-tracker/wiki/How-To-Upvote-An-Issue)
 
 ---
