@@ -2,7 +2,7 @@
 ---
 
 # How to upvote an issue:
-1. Log into GitHub.
+1. Log into GitHub, if you are not already logged in.
     * Note: If you need to create an account first, I recommend using your in-game pilot name.
 2. Locate the **Reactions** button, which looks like this:  
         ![](https://cloud.githubusercontent.com/assets/27810004/26039518/c13a970c-38e9-11e7-8348-cdff37ca59c9.PNG)
