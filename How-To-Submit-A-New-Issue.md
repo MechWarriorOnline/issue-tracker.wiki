@@ -12,11 +12,11 @@ It looks like this: ![](https://help.github.com/assets/images/help/repository/re
 ![](https://help.github.com/assets/images/help/issues/new_issues_button.png).
 6. Enter a clear understandable title for your issue.
 7. Enter the specifics of your issue.
-    * If reporting a bug, include all the details that PGI devs might possibly need in order to reproduce your bug. If it can't be reproduced, it can't be fixed!
-    * If reporting a QoL suggestion, explain the exact part of the User Interface or User Experience that you are referring to, the difficulty involved in using that part of the UI/UX, and your specific suggestion to improve it.
+    * If reporting a bug, include all the details that PGI devs might possibly need in order to reproduce your bug. If it can't be reproduced, it can't be fixed! Also include screenshots or other relevant images by simply dragging them in.
+    * If reporting a QoL suggestion, explain the exact part of the User Interface or User Experience that you are referring to, the difficulty involved in using that part of the UI/UX, and then your specific proposal to improve it. You can also include screenshots/images/mock-ups with your issue simply by dragging them in.
   
 # After you have submitted your issue...
-1. Each day, moderators review recent submissions. If everything is in order, he/she will add the appropriate tags to your submission (e.g. Bug/Enhancement/Feature-Request/etc). If anything needs to be tweaked, the moderator will add a comment to your issue describing whatever you need to fix.
+1. Each day, moderators review recent submissions. If everything is in order, a moderator will add the appropriate tags to your submission (e.g. Bug/Enhancement/Feature-Request/etc). If anything needs to be tweaked, the moderator will add a comment to your issue describing whatever you need to fix.
 2. **Get Publicity For Your Issue!!!** Once your issue has been vetted by a moderator, we encourage you to spread the word! An issue with very few upvotes might never get addressed. Get out there and post links to your issue on [/r/OutreachHPG](https://www.reddit.com/r/OutreachHPG/), on [/r/mwo](https://www.reddit.com/r/mwo/), and on [the forum](https://mwomercs.com/forums/). Get your friends and unit-mates to upvote your issue too.
 
 
