@@ -20,6 +20,8 @@ It looks like this: ![](https://help.github.com/assets/images/help/repository/re
 1. Each day, moderators review recent submissions. If everything is in order, a moderator will add the appropriate tags to your submission (e.g. Bug/Enhancement/Feature-Request/etc). If anything needs to be tweaked, the moderator will add a comment to your issue describing whatever you need to fix.
 2. **Get Publicity For Your Issue!!!** Once your issue has been vetted by a moderator, spread the word! An issue with very few upvotes might never get addressed. Get out there and post links to your issue on [/r/OutreachHPG](https://www.reddit.com/r/OutreachHPG/), on [/r/mwo](https://www.reddit.com/r/mwo/), and on [the forum](https://mwomercs.com/forums/). Encourage your friends and unit-mates to upvote your issue too.
 
+# Once your issue gets resolved...
+* [Post a comment](https://github.com/MechWarriorOnline/issue-tracker/wiki/When-To-Add-A-Comment-To-An-Issue) on your issue letting the Mods know that it can be closed. Include the patch/date in which the issue was resolved. We, as a community, need to make sure this Issue Tracker stays up to date with the most recent developments!
 
 
 ---  
