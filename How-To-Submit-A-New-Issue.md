@@ -6,7 +6,7 @@
 2. Log into GitHub.
     * Note: If you need to create an account first, I recommend using your in-game pilot name.
 3. Navigate to the [Issues](https://github.com/MechWarriorOnline/issue-tracker/issues) tab, near the top of this page.  
-It looks like this: ![](https://help.github.com/assets/images/help/repository/repo-tabs-issues.png)
+It looks something like this: ![](https://help.github.com/assets/images/help/repository/repo-tabs-issues.png)
 4. Search through existing issues to make sure it hasn't already been reported. *Seriously, do this!*
     * If it already exists, simply [upvote it](https://github.com/MechWarriorOnline/issue-tracker/wiki/How-To-Upvote-An-Issue), and you're done!
 5. Click on the [New Issue](https://github.com/MechWarriorOnline/issue-tracker/issues/new) button, which looks like this:  
