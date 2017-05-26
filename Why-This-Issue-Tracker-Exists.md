@@ -43,18 +43,18 @@ My heart goes out to the lowly devs at PGI. Speaking as a software engineer, sof
 
 Part of the root cause of the problem, at least as I see it, is twofold:
 
-* The developers don't have enough of the right information to go on.
-
 * The decision makers don't have enough of the right information to go on.
+
+* The developers don't have enough of the right information to go on.
 
 (e.g. Russ' Twitter stream is not a great starting-place for market research.)
 
 
 The best solution that I can come up with is similarly twofold:
 
-* Provide information that is immediately useful to the devs, e.g. bugs and easy-to-implement enhancements.
+* Provide information that is immediately useful to the decision-makers, e.g. prioritized **_un_**controversial issues that are ranked by votes from a large cross-section of the community.
 
-* Provide information that is immediately useful to the decision-makers, e.g. prioritized *un*controversial issues that are ranked by votes from a large cross-section of the community.
+* Provide information that is immediately useful to the devs, e.g. bugs and easy-to-implement enhancements.
 
 Why go through all this effort? I owe it to myself, and to the enjoyment I get out of MWO. I am hoping a sizable chunk of the community feels similarly to me, and takes the time to upvote all the issues that resonate with them.
 
