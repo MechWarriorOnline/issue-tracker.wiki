@@ -52,7 +52,7 @@ Part of the root cause of the problem, at least as I see it, is twofold:
 
 The best solution that I can come up with is similarly twofold:
 
-* Provide information that is immediately useful to the decision-makers, e.g. prioritized **_un_**controversial issues that are ranked by votes from a large cross-section of the community.
+* Provide information that is immediately useful to the decision-makers, e.g. prioritized *un*controversial issues that are ranked by votes from a large cross-section of the community.
 
 * Provide information that is immediately useful to the devs, e.g. bugs and easy-to-implement enhancements.
 
