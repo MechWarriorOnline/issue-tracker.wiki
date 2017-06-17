@@ -10,11 +10,11 @@
   * It helps refine the proposed change.
   * It points out potential upsides/downsides.
   * It constructively ties aspects of this issue into aspects of other issues.
-  * It indicates that the issue has been addressed in a patch, listing the patch version and date.
+  * **It indicates that the issue has been addressed in a patch, listing the patch version and date.**
 * Only add a comment to a Bug if it falls into one of these categories:
   * It offers more insight about the conditions under which the bug occurs.
   * It provides more details about the symptoms of the bug.
-  * It indicates that the bug has been fixed in a patch, listing the patch version and date.
-  
+  * **It indicates that the bug has been fixed in a patch, listing the patch version and date.** 
+* *We, as a community, need to make sure this Issue Tracker stays up to date with the most recent developments!*
 ---  
 ---  
