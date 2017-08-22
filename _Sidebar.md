@@ -5,3 +5,6 @@
 * [How To Upvote An Issue](https://github.com/MechWarriorOnline/issue-tracker/wiki/How-To-Upvote-An-Issue)
 * [How To Submit A New Issue](https://github.com/MechWarriorOnline/issue-tracker/wiki/How-To-Submit-A-New-Issue)
 * [When To Add A Comment To An Issue](https://github.com/MechWarriorOnline/issue-tracker/wiki/When-To-Add-A-Comment-To-An-Issue)
+* Jump To: [Bug Reports](https://github.com/MechWarriorOnline/issue-tracker/issues?q=is%3Aopen+is%3Aissue+label%3A%22Type%3A+Bug%22+sort%3Acreated-asc)
+* Jump To: [Enhancement Requests](https://github.com/MechWarriorOnline/issue-tracker/issues?q=is%3Aopen+is%3Aissue+sort%3Acreated-asc+label%3A%22Type%3A+Enhancement%22)
+* Jump To: [Feature Requests](https://github.com/MechWarriorOnline/issue-tracker/issues?q=is%3Aopen+is%3Aissue+sort%3Acreated-asc+label%3A%22Type%3A+Feature+Request%22)
