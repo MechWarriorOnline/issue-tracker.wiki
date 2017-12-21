@@ -10,7 +10,7 @@ Given the limited reources of a company as small as PGI, the intended purposes o
       1. Minor annoyances in the UI/UX (User Interface/User Experience) that annoy you every time you encounter it.  
       2. Minor potential changes that most users don't know they want, but upon seeing it might say, "Ohhhh, that's so much better!" or "How did I live without this?!"
 
-    * A decent metric for "small-to-medium" is: "Would this take PGI devs just a few days (1 week max) to implement?"... as compared to, for example, the New Skill Tree which has been in the works for a very long time.
+    * A decent metric for _small_ in "small-to-medium" is: "Would this take PGI devs just a few days (1 week max) to implement?"... as compared to, for example, the New Skill Tree which was in the works for a very long time.
 4. To indicate to PGI, via the number of upvotes, the community's desire for how to prioritize enhancements and features.
 
 ---
